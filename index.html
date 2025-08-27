@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Falcon Dev</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    .fade-in {
+      opacity: 0;
+      transform: translateY(20px);
+      transition: all 0.6s ease-out;
+    }
+    .fade-in.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  </style>
+</head>
+<body class="min-h-screen bg-gray-50 text-gray-900 flex flex-col font-sans">
+
+  <!-- Header -->
+  <header class="fixed top-0 w-full bg-white/80 backdrop-blur-md shadow-sm z-50">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-extrabold tracking-tight text-blue-600">Falcon Dev</h1>
+      <nav class="space-x-6 text-sm font-medium">
+        <a href="#about" class="hover:text-blue-600 transition">About</a>
+        <a href="#services" class="hover:text-blue-600 transition">Services</a>
+        <a href="#stack" class="hover:text-blue-600 transition">Tech Stack</a>
+        <a href="#contact" class="hover:text-blue-600 transition">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="flex flex-col justify-center items-center text-center min-h-screen px-6 bg-gradient-to-br from-blue-50 via-white to-blue-100">
+    <h2 class="text-5xl md:text-6xl font-extrabold mb-6 text-gray-900 fade-in">Building the Future of Tech</h2>
+    <p class="text-lg md:text-xl max-w-2xl mb-8 text-gray-600 fade-in">
+      Falcon Dev is a team of passionate developers crafting modern solutions with speed, precision, and style.
+    </p>
+    <a href="#contact"
+      class="bg-blue-600 text-white px-8 py-4 rounded-2xl shadow-lg hover:bg-blue-700 hover:scale-105 transition transform fade-in">
+      Get in Touch
+    </a>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-24 bg-white text-center">
+    <h3 class="text-3xl font-bold mb-6 fade-in">About Us</h3>
+    <p class="max-w-3xl mx-auto text-gray-600 text-lg leading-relaxed fade-in">
+      At Falcon Dev, we specialize in creating clean, scalable, and efficient software. 
+      Our philosophy is simple: build with quality, move fast, and deliver value. 
+      From startups to enterprises, we help businesses achieve digital excellence.
+    </p>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="py-24 bg-gray-100 text-center">
+    <h3 class="text-3xl font-bold mb-12 fade-in">Our Services</h3>
+    <div class="grid gap-8 md:grid-cols-3 max-w-6xl mx-auto px-6">
+      <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:scale-105 transition transform fade-in">
+        <h4 class="text-xl font-semibold mb-3">🌐 Web Development</h4>
+        <p class="text-gray-600">Modern, responsive, and scalable websites tailored to your needs.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:scale-105 transition transform fade-in">
+        <h4 class="text-xl font-semibold mb-3">📱 Mobile Apps</h4>
+        <p class="text-gray-600">Cross-platform mobile solutions that look great and perform smoothly.</p>
+      </div>
+      <div class="bg-white p-8 rounded-2xl shadow hover:shadow-xl hover:scale-105 transition transform fade-in">
+        <h4 class="text-xl font-semibold mb-3">☁️ Cloud & DevOps</h4>
+        <p class="text-gray-600">CI/CD, cloud infrastructure, and automation for faster delivery.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Tech Stack -->
+  <section id="stack" class="py-24 bg-white text-center">
+    <h3 class="text-3xl font-bold mb-12 fade-in">Our Tech Stack</h3>
+    <div class="grid gap-8 sm:grid-cols-2 md:grid-cols-4 max-w-6xl mx-auto px-6">
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">HTML5</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">CSS3</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JS" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">JavaScript</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">React</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/flutter/flutter-original.svg" alt="Flutter" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">Flutter</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">Node.js</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" alt="Python" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">Python</p>
+      </div>
+      <div class="bg-gray-50 p-8 rounded-xl shadow hover:shadow-md hover:scale-105 transition transform fade-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" alt="Docker" class="w-12 h-12 mx-auto mb-3">
+        <p class="font-medium">Docker</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-24 bg-gradient-to-br from-blue-600 to-blue-800 text-center text-white">
+    <h3 class="text-3xl font-bold mb-6 fade-in">Get in Touch</h3>
+    <p class="mb-8 text-lg max-w-xl mx-auto fade-in">We’d love to hear from you! Let’s build something amazing together.</p>
+    <a href="mailto:contact@falcondev.com"
+      class="bg-white text-blue-700 px-8 py-4 rounded-2xl shadow-lg hover:scale-105 transition transform fade-in">
+      Email Us
+    </a>
+  </section>
+
+  <!-- Footer -->
+  <footer class="p-6 text-center text-gray-500 text-sm bg-gray-50">
+    © <script>document.write(new Date().getFullYear())</script> Falcon Dev. All rights reserved.
+  </footer>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollTopBtn"
+    class="hidden fixed bottom-6 right-6 bg-blue-600 text-white p-3 rounded-full shadow-lg hover:bg-blue-700 transition">
+    ↑
+  </button>
+
+  <script>
+    // Scroll to top button
+    const scrollBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 200) {
+        scrollBtn.classList.remove("hidden");
+      } else {
+        scrollBtn.classList.add("hidden");
+      }
+    });
+    scrollBtn.addEventListener("click", () => {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+
+    // Fade-in on scroll
+    const faders = document.querySelectorAll(".fade-in");
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("visible");
+        }
+      });
+    }, { threshold: 0.2 });
+    faders.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
